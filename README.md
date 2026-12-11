@@ -1,4 +1,4 @@
-⠀⠀⠀⠀⠀⠀⠀![](https://komarev.com/ghpvc/?username=angelspup&label=kafes.&color=D7B0CD&style=flat)⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Mrs+Saint+Delafield&size=35&pause=1000&color=DEAFD2&background=35588200&center=true&width=435&lines=The+past+could+alway+be+anmhilate;But+the+future+was+inevitable" alt="Typing SVG" /></a>
+⠀⠀⠀⠀⠀⠀⠀![](https://komarev.com/ghpvc/?username=angelspup&label=kafes.&color=D7B0CD&style=plastic)⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Mrs+Saint+Delafield&size=35&pause=1000&color=DEAFD2&background=35588200&center=true&width=435&lines=The+past+could+alway+be+anmhilate;But+the+future+was+inevitable" alt="Typing SVG" /></a>
 
 ---
 

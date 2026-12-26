@@ -1,4 +1,4 @@
-⠀⠀⠀⠀⠀⠀⠀![](https://komarev.com/ghpvc/?username=angelspup&label=kafes.&color=D7B0CD&style=plastic)⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀![](https://komarev.com/ghpvc/?username=angelspup&label=kafes.&color=red&style=plastic)⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀
 ---
 
